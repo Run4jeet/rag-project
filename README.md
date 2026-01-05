@@ -210,7 +210,7 @@ Built as part of a hands-on GenAI learning journey toward:
 
 📜 License
 
-MIT (or your preferred license)
+MIT
 
 ⸻
 
